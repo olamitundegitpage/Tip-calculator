@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  
+  <title>Frontend Mentor | Tip calculator app</title>
+  <link rel="stylesheet" href="index.css">
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    .attribution { font-size: 11px; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+  </style>
+</head>
+<body>
+  <main>
+    <section class="sec1">
+      <label for="bill">Bill <br>
+        <input type="number" name="bill" id="bill" placeholder="0" style="padding: 10px; width: 220px; border-radius: 5px; text-align: right;">
+        <img class="dollar" src="images/icon-dollar.svg" alt="">
+      </label><br><br>
+
+      <p>Select tip</p>
+    
+        <button value="5" type="button" class="tip_percentage">5%</button>
+        <button value="10" type="button" class="tip_percentage">10%</button>
+        <button value="15" type="button" class="tip_percentage">15%</button><br><br>
+        <button value="25" type="button" class="tip_percentage">25%</button>
+        <button value="50" type="button" class="tip_percentage">50%</button>
+        <input type="text" class="custom_tip_percentage" placeholder="custom" style="padding: 10px; width: 70px; border-radius: 5px;">
+      
+      <br>
+      <label for="people">
+        <span><br>
+          <span>
+            Number of people
+          </span>
+          <span class="error" style="display: none; color: red;">
+            cant be zero
+
+          </span>
+        </span><br>
+        <input type="number" name="people" id="people" placeholder="0" style="padding: 10px; width: 220px; border-radius: 5px;">
+      </label>
+    </section>
+
+    <section class="sec2">
+      <div class="div-1">
+        <div>
+          <p>Tip Amount</p>
+          <span>/person</span>
+        </div>
+        <div class="tipPerPerson" style=" color: aqua; font-size: 40px;">0.00</div>
+      </div><br>
+
+      <div class="div-2">
+        <div>
+          <p>Total</p>
+          <span>/person</span>
+        </div>
+
+        <div class="totalPerPerson" style=" color: aqua; font-size: 40px;">0.00</div>
+      </div><br><br><br><br><br>
+
+      
+
+      <button class="reset" type="reset" style="width: 210px; border-radius: 5px; background-color: aqua;">reset</button>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+
+</body>
+</html>

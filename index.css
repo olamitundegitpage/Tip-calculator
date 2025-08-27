@@ -1,0 +1,84 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: rgb(31, 240, 223);
+    justify-content: center;
+}
+
+main{
+    display: flex;
+    margin: auto;
+    align-items: center;
+    margin-top: 100px;
+    background: white;
+    padding: 50px;
+    gap: 50px;
+    width: 600px;
+    justify-content: center;
+    border-radius: 20px;
+}
+.dollar{
+    position: relative;
+    bottom: 27px;
+    right: -10px;
+}
+
+button{
+    background-color: rgb(4, 73, 73);
+    padding: 10px;
+    width: 70px;
+    color: white;
+    border-radius: 5px;
+}
+
+button:hover{
+    background-color: aqua;
+}
+.sec2{
+    background: rgb(2, 61, 54);
+    padding: 20px;
+    width: 250px;
+    color: white;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    /* margin: 10px; */
+}
+
+.div-1{
+    display: flex;
+    justify-content: space-between;
+}
+
+.div-2{
+    display: flex;
+    justify-content: space-between;
+}
+
+@media(max-width: 375px){
+    body{
+        justify-content: flex-start;
+        align-items: flex-start;
+        padding: 10px;
+        /* margin: 10px; */
+    }
+   main{
+    flex-direction: column;
+    padding: 20px;
+    width: 280px;
+    height: auto;
+    background-size: contain;
+    
+   }
+
+   button{
+
+   }
+}
+
+
+
